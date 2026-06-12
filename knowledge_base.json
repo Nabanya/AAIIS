@@ -1,0 +1,562 @@
+{
+  "Ashwagandha": {
+    "botanical_name": "Withania somnifera",
+    "phytochemical": "Withanolides",
+    "enzyme": "CYP3A4 inhibitor",
+    "interactions": [
+      {
+        "drug": "Lorazepam",
+        "drug_class": "Benzodiazepine",
+        "severity": "Monitor",
+        "mechanism": "Ashwagandha inhibits CYP3A4, slowing lorazepam metabolism and amplifying sedative effect",
+        "alternative": "Reduce lorazepam dose or monitor sedation levels closely"
+      },
+      {
+        "drug": "Levothyroxine",
+        "drug_class": "Thyroid hormone",
+        "severity": "Monitor",
+        "mechanism": "Ashwagandha stimulates thyroid hormone production, potentially causing hyperthyroidism when combined with levothyroxine",
+        "alternative": "Monitor TSH levels regularly; adjust levothyroxine dose as needed"
+      },
+      {
+        "drug": "Immunosuppressants (Cyclosporine)",
+        "drug_class": "Immunosuppressant",
+        "severity": "Contraindicated",
+        "mechanism": "Ashwagandha stimulates immune function, directly opposing immunosuppressive therapy",
+        "alternative": "Avoid combination; consult physician before use"
+      }
+    ]
+  },
+  "Turmeric": {
+    "botanical_name": "Curcuma longa",
+    "phytochemical": "Curcumin",
+    "enzyme": "CYP1A2, CYP3A4 inhibitor; P-glycoprotein inhibitor",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "Curcumin inhibits platelet aggregation and CYP2C9, increasing warfarin plasma levels and bleeding risk",
+        "alternative": "Monitor INR closely; consider dose reduction of warfarin"
+      },
+      {
+        "drug": "Paracetamol (Acetaminophen)",
+        "drug_class": "Analgesic",
+        "severity": "Inform",
+        "mechanism": "Curcumin inhibits CYP1A2 mildly, slightly slowing paracetamol metabolism; low clinical risk at normal doses",
+        "alternative": "Safe at standard doses; avoid high-dose combination"
+      },
+      {
+        "drug": "Aspirin",
+        "drug_class": "Antiplatelet / NSAID",
+        "severity": "Monitor",
+        "mechanism": "Additive antiplatelet effect increases bleeding risk",
+        "alternative": "Avoid high-dose turmeric supplements with aspirin therapy"
+      }
+    ]
+  },
+  "Guggul": {
+    "botanical_name": "Commiphora wightii",
+    "phytochemical": "Guggulsterones (E and Z)",
+    "enzyme": "CYP3A4 inducer; P-glycoprotein inducer",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Contraindicated",
+        "mechanism": "Guggulsterones induce CYP3A4, dramatically reducing warfarin plasma levels and increasing clot risk",
+        "alternative": "Avoid combination entirely; use statin therapy under physician guidance instead"
+      },
+      {
+        "drug": "Atorvastatin",
+        "drug_class": "Statin",
+        "severity": "Monitor",
+        "mechanism": "Guggul induces CYP3A4, reducing atorvastatin bioavailability by up to 40%",
+        "alternative": "Monitor lipid levels; consider pravastatin (less CYP3A4 dependent)"
+      },
+      {
+        "drug": "Diltiazem",
+        "drug_class": "Calcium channel blocker",
+        "severity": "Monitor",
+        "mechanism": "CYP3A4 induction reduces diltiazem plasma concentration, reducing antihypertensive effect",
+        "alternative": "Monitor blood pressure; adjust diltiazem dose as needed"
+      }
+    ]
+  },
+  "Tulsi": {
+    "botanical_name": "Ocimum sanctum",
+    "phytochemical": "Eugenol, Ursolic acid",
+    "enzyme": "CYP2C9 inhibitor; COX inhibitor",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "Eugenol inhibits platelet aggregation and CYP2C9, increasing warfarin levels and bleeding risk",
+        "alternative": "Monitor INR frequently if used together"
+      },
+      {
+        "drug": "Metformin",
+        "drug_class": "Antidiabetic",
+        "severity": "Inform",
+        "mechanism": "Tulsi has hypoglycaemic properties; additive effect with metformin may lower blood glucose excessively",
+        "alternative": "Monitor blood glucose levels regularly"
+      },
+      {
+        "drug": "Phenobarbitone",
+        "drug_class": "Anticonvulsant",
+        "severity": "Monitor",
+        "mechanism": "Tulsi may alter metabolism of phenobarbitone via CYP enzyme modulation",
+        "alternative": "Monitor drug levels and seizure control"
+      }
+    ]
+  },
+  "Brahmi": {
+    "botanical_name": "Bacopa monnieri",
+    "phytochemical": "Bacosides A and B",
+    "enzyme": "Acetylcholinesterase inhibitor; CYP3A4 inhibitor",
+    "interactions": [
+      {
+        "drug": "Donepezil",
+        "drug_class": "Cholinesterase inhibitor",
+        "severity": "Monitor",
+        "mechanism": "Additive acetylcholinesterase inhibition may cause cholinergic excess — nausea, bradycardia, excessive secretions",
+        "alternative": "Avoid combination or use under neurologist supervision"
+      },
+      {
+        "drug": "Amitriptyline",
+        "drug_class": "Tricyclic antidepressant",
+        "severity": "Monitor",
+        "mechanism": "Brahmi inhibits CYP3A4, increasing amitriptyline plasma levels and cardiac risk",
+        "alternative": "Monitor ECG and drug levels; consider dose reduction"
+      },
+      {
+        "drug": "Phenytoin",
+        "drug_class": "Anticonvulsant",
+        "severity": "Monitor",
+        "mechanism": "Bacosides may alter phenytoin metabolism, affecting seizure threshold",
+        "alternative": "Monitor phenytoin levels and adjust dose accordingly"
+      }
+    ]
+  },
+  "Neem": {
+    "botanical_name": "Azadirachta indica",
+    "phytochemical": "Nimbolide, Azadirachtin",
+    "enzyme": "CYP2C8 inhibitor; P-glycoprotein modulator",
+    "interactions": [
+      {
+        "drug": "Insulin",
+        "drug_class": "Antidiabetic",
+        "severity": "Monitor",
+        "mechanism": "Neem has significant hypoglycaemic effect; combined with insulin may cause severe hypoglycaemia",
+        "alternative": "Monitor blood glucose closely; reduce insulin dose if needed"
+      },
+      {
+        "drug": "Lithium",
+        "drug_class": "Mood stabilizer",
+        "severity": "Monitor",
+        "mechanism": "Neem acts as a diuretic, reducing lithium clearance and increasing toxicity risk",
+        "alternative": "Monitor serum lithium levels regularly"
+      },
+      {
+        "drug": "Cyclosporine",
+        "drug_class": "Immunosuppressant",
+        "severity": "Contraindicated",
+        "mechanism": "Neem's immunostimulant properties directly oppose cyclosporine's immunosuppression",
+        "alternative": "Avoid; may precipitate organ rejection in transplant patients"
+      }
+    ]
+  },
+  "Triphala": {
+    "botanical_name": "Emblica officinalis + Terminalia chebula + Terminalia bellirica",
+    "phytochemical": "Tannins, Gallic acid, Chebulinic acid",
+    "enzyme": "CYP3A4 inhibitor; P-glycoprotein inhibitor",
+    "interactions": [
+      {
+        "drug": "Methotrexate",
+        "drug_class": "Antimetabolite / DMARD",
+        "severity": "Contraindicated",
+        "mechanism": "Triphala inhibits P-glycoprotein, increasing methotrexate absorption and causing severe toxicity",
+        "alternative": "Avoid combination entirely"
+      },
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "Gallic acid inhibits platelet aggregation, additive anticoagulant effect increases bleeding risk",
+        "alternative": "Monitor INR; reduce warfarin dose if INR elevated"
+      },
+      {
+        "drug": "Antacids (Omeprazole)",
+        "drug_class": "Proton pump inhibitor",
+        "severity": "Inform",
+        "mechanism": "Tannins in Triphala bind to omeprazole, reducing its absorption and efficacy",
+        "alternative": "Take Triphala and omeprazole at least 2 hours apart"
+      }
+    ]
+  },
+  "Shatavari": {
+    "botanical_name": "Asparagus racemosus",
+    "phytochemical": "Shatvarins, Saponins",
+    "enzyme": "Phytoestrogen activity; mild CYP19 modulation",
+    "interactions": [
+      {
+        "drug": "Tamoxifen",
+        "drug_class": "Selective estrogen receptor modulator",
+        "severity": "Contraindicated",
+        "mechanism": "Shatavari's phytoestrogenic activity may compete with tamoxifen at estrogen receptors, reducing its anti-cancer efficacy",
+        "alternative": "Avoid in breast cancer patients on tamoxifen"
+      },
+      {
+        "drug": "Diuretics (Furosemide)",
+        "drug_class": "Loop diuretic",
+        "severity": "Monitor",
+        "mechanism": "Shatavari has mild diuretic properties; additive effect may cause electrolyte imbalance",
+        "alternative": "Monitor potassium and sodium levels"
+      },
+      {
+        "drug": "Metformin",
+        "drug_class": "Antidiabetic",
+        "severity": "Inform",
+        "mechanism": "Mild additive hypoglycaemic effect; generally safe but monitor glucose",
+        "alternative": "Monitor blood glucose; no dose change usually required"
+      }
+    ]
+  },
+  "Arjuna": {
+    "botanical_name": "Terminalia arjuna",
+    "phytochemical": "Arjunolic acid, Arjunetin",
+    "enzyme": "CYP2D6 inhibitor; Cardiac glycoside-like activity",
+    "interactions": [
+      {
+        "drug": "Digoxin",
+        "drug_class": "Cardiac glycoside",
+        "severity": "Contraindicated",
+        "mechanism": "Arjuna has cardiac glycoside-like activity; additive effect with digoxin causes severe bradycardia and arrhythmia",
+        "alternative": "Avoid combination; cardiac monitoring required if used"
+      },
+      {
+        "drug": "Metoprolol",
+        "drug_class": "Beta blocker",
+        "severity": "Monitor",
+        "mechanism": "CYP2D6 inhibition increases metoprolol plasma levels, causing excessive bradycardia and hypotension",
+        "alternative": "Monitor heart rate and blood pressure closely"
+      },
+      {
+        "drug": "Atorvastatin",
+        "drug_class": "Statin",
+        "severity": "Inform",
+        "mechanism": "Both have cardioprotective effects; combination is generally beneficial but may enhance hypotensive effect",
+        "alternative": "Safe to combine; monitor blood pressure"
+      }
+    ]
+  },
+  "Giloy": {
+    "botanical_name": "Tinospora cordifolia",
+    "phytochemical": "Tinosporin, Berberine, Palmatine",
+    "enzyme": "CYP3A4 inhibitor; immunomodulator",
+    "interactions": [
+      {
+        "drug": "Cyclosporine",
+        "drug_class": "Immunosuppressant",
+        "severity": "Contraindicated",
+        "mechanism": "Giloy strongly stimulates immune function, directly opposing cyclosporine immunosuppression — risk of organ rejection",
+        "alternative": "Absolutely avoid in transplant patients"
+      },
+      {
+        "drug": "Metformin",
+        "drug_class": "Antidiabetic",
+        "severity": "Monitor",
+        "mechanism": "Berberine in Giloy has strong hypoglycaemic action; additive effect with metformin risks hypoglycaemia",
+        "alternative": "Monitor blood glucose; reduce metformin dose if needed"
+      },
+      {
+        "drug": "Azathioprine",
+        "drug_class": "Immunosuppressant",
+        "severity": "Contraindicated",
+        "mechanism": "Immunostimulant effect opposes azathioprine therapy in autoimmune disease management",
+        "alternative": "Avoid; may worsen autoimmune condition"
+      }
+    ]
+  },
+  "Karela": {
+    "botanical_name": "Momordica charantia",
+    "phytochemical": "Charantin, Polypeptide-p, Vicine",
+    "enzyme": "Insulin-like activity; CYP2C9 inhibitor",
+    "interactions": [
+      {
+        "drug": "Glibenclamide",
+        "drug_class": "Sulphonylurea antidiabetic",
+        "severity": "Contraindicated",
+        "mechanism": "Karela mimics insulin and has strong hypoglycaemic effect; combined with glibenclamide causes severe life-threatening hypoglycaemia",
+        "alternative": "Avoid combination; if using Karela, reduce antidiabetic dose under supervision"
+      },
+      {
+        "drug": "Insulin",
+        "drug_class": "Antidiabetic",
+        "severity": "Monitor",
+        "mechanism": "Additive hypoglycaemic effect; polypeptide-p mimics insulin action",
+        "alternative": "Monitor blood glucose every 2–3 hours; adjust insulin dose"
+      },
+      {
+        "drug": "Chlorpromazine",
+        "drug_class": "Antipsychotic",
+        "severity": "Monitor",
+        "mechanism": "Vicine in Karela may cause haemolytic anaemia in G6PD-deficient patients when combined with oxidant drugs",
+        "alternative": "Screen for G6PD deficiency before use"
+      }
+    ]
+  },
+  "Amla": {
+    "botanical_name": "Phyllanthus emblica",
+    "phytochemical": "Emblicanin A and B, Vitamin C, Ellagic acid",
+    "enzyme": "CYP2C9 inhibitor; antioxidant activity",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "High Vitamin C content and CYP2C9 inhibition increases warfarin plasma levels; bleeding risk elevated",
+        "alternative": "Monitor INR; maintain consistent Amla intake"
+      },
+      {
+        "drug": "Iron supplements (Ferrous sulphate)",
+        "drug_class": "Mineral supplement",
+        "severity": "Inform",
+        "mechanism": "Vitamin C in Amla significantly enhances iron absorption — beneficial but may cause iron overload in susceptible patients",
+        "alternative": "Beneficial combination for anaemia; avoid in haemochromatosis"
+      },
+      {
+        "drug": "Aluminium antacids",
+        "drug_class": "Antacid",
+        "severity": "Inform",
+        "mechanism": "Amla's acidity may reduce antacid efficacy; take 2 hours apart",
+        "alternative": "Separate administration by 2 hours"
+      }
+    ]
+  },
+  "Shilajit": {
+    "botanical_name": "Asphaltum punjabianum",
+    "phytochemical": "Fulvic acid, Humic acid, DBPs (Dibenzo-alpha-pyrones)",
+    "enzyme": "P-glycoprotein inhibitor; mitochondrial enhancer",
+    "interactions": [
+      {
+        "drug": "Digoxin",
+        "drug_class": "Cardiac glycoside",
+        "severity": "Monitor",
+        "mechanism": "Fulvic acid inhibits P-glycoprotein, increasing digoxin bioavailability and risk of toxicity",
+        "alternative": "Monitor digoxin levels; watch for toxicity signs (nausea, visual changes)"
+      },
+      {
+        "drug": "Antihypertensives (Amlodipine)",
+        "drug_class": "Calcium channel blocker",
+        "severity": "Inform",
+        "mechanism": "Shilajit mildly lowers blood pressure; additive effect with amlodipine may cause hypotension",
+        "alternative": "Monitor blood pressure; generally safe at normal doses"
+      },
+      {
+        "drug": "Iron supplements",
+        "drug_class": "Mineral supplement",
+        "severity": "Inform",
+        "mechanism": "Fulvic acid enhances iron absorption significantly; may cause iron overload in susceptible individuals",
+        "alternative": "Avoid high-dose iron supplements with Shilajit"
+      }
+    ]
+  },
+  "Noni": {
+    "botanical_name": "Morinda citrifolia",
+    "phytochemical": "Proxeronine, Scopoletin, Damnacanthal",
+    "enzyme": "CYP3A4 inhibitor; potassium-sparing diuretic effect",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Contraindicated",
+        "mechanism": "Noni juice significantly inhibits CYP3A4 and CYP2C9, dramatically increasing warfarin levels — severe bleeding risk",
+        "alternative": "Avoid completely with warfarin therapy"
+      },
+      {
+        "drug": "ACE inhibitors (Enalapril)",
+        "drug_class": "Antihypertensive",
+        "severity": "Monitor",
+        "mechanism": "Noni has high potassium content; combined with ACE inhibitors causes dangerous hyperkalaemia",
+        "alternative": "Monitor serum potassium levels regularly"
+      },
+      {
+        "drug": "Hepatotoxic drugs (Paracetamol high dose)",
+        "drug_class": "Analgesic",
+        "severity": "Monitor",
+        "mechanism": "Noni has documented hepatotoxic potential; combination with hepatotoxic drugs increases liver damage risk",
+        "alternative": "Avoid prolonged use; monitor liver function tests"
+      }
+    ]
+  },
+  "Trikatu": {
+    "botanical_name": "Piper nigrum + Piper longum + Zingiber officinale",
+    "phytochemical": "Piperine, Gingerols, Shogaols",
+    "enzyme": "CYP3A4 inhibitor; P-glycoprotein inhibitor; bioavailability enhancer",
+    "interactions": [
+      {
+        "drug": "Phenytoin",
+        "drug_class": "Anticonvulsant",
+        "severity": "Contraindicated",
+        "mechanism": "Piperine strongly inhibits CYP3A4 and P-gp, increasing phenytoin bioavailability by up to 50% — toxicity risk",
+        "alternative": "Avoid combination; monitor phenytoin levels if inadvertently combined"
+      },
+      {
+        "drug": "Rifampicin",
+        "drug_class": "Antibiotic / Anti-TB",
+        "severity": "Monitor",
+        "mechanism": "Piperine dramatically increases rifampicin absorption, potentially causing hepatotoxicity",
+        "alternative": "Avoid Trikatu during TB treatment"
+      },
+      {
+        "drug": "Carbamazepine",
+        "drug_class": "Anticonvulsant",
+        "severity": "Monitor",
+        "mechanism": "Piperine increases carbamazepine bioavailability, increasing toxicity risk",
+        "alternative": "Monitor drug levels; reduce carbamazepine dose if needed"
+      }
+    ]
+  },
+  "Punarnava": {
+    "botanical_name": "Boerhavia diffusa",
+    "phytochemical": "Punarnavine, Boeravinone",
+    "enzyme": "Diuretic mechanism; mild CYP modulation",
+    "interactions": [
+      {
+        "drug": "Lithium",
+        "drug_class": "Mood stabilizer",
+        "severity": "Contraindicated",
+        "mechanism": "Punarnava is a potent diuretic; reduces lithium renal clearance causing lithium toxicity",
+        "alternative": "Avoid; lithium toxicity is life-threatening"
+      },
+      {
+        "drug": "Furosemide",
+        "drug_class": "Loop diuretic",
+        "severity": "Monitor",
+        "mechanism": "Additive diuretic effect causes severe dehydration and electrolyte imbalance",
+        "alternative": "Monitor electrolytes; avoid high doses of both simultaneously"
+      },
+      {
+        "drug": "Metformin",
+        "drug_class": "Antidiabetic",
+        "severity": "Inform",
+        "mechanism": "Mild hypoglycaemic synergy; generally safe but monitor blood glucose",
+        "alternative": "Monitor blood glucose levels"
+      }
+    ]
+  },
+  "Shankhpushpi": {
+    "botanical_name": "Convolvulus pluricaulis",
+    "phytochemical": "Scopoletin, Kaempferol, Shankhpushpine",
+    "enzyme": "CYP2C19 inhibitor; CNS depressant",
+    "interactions": [
+      {
+        "drug": "Phenytoin",
+        "drug_class": "Anticonvulsant",
+        "severity": "Contraindicated",
+        "mechanism": "Shankhpushpi significantly reduces phenytoin plasma levels by 50%, causing uncontrolled seizures",
+        "alternative": "Absolutely avoid in epilepsy patients on phenytoin"
+      },
+      {
+        "drug": "Diazepam",
+        "drug_class": "Benzodiazepine",
+        "severity": "Monitor",
+        "mechanism": "Additive CNS depression; excessive sedation and respiratory depression risk",
+        "alternative": "Reduce diazepam dose; monitor sedation level"
+      },
+      {
+        "drug": "Omeprazole",
+        "drug_class": "Proton pump inhibitor",
+        "severity": "Inform",
+        "mechanism": "CYP2C19 inhibition may increase omeprazole plasma levels; mild clinical significance",
+        "alternative": "Generally safe; monitor for omeprazole side effects"
+      }
+    ]
+  },
+  "Vijaysar": {
+    "botanical_name": "Pterocarpus marsupium",
+    "phytochemical": "Pterostilbene, Epicatechin, Marsupin",
+    "enzyme": "Insulin secretagogue; CYP2C9 inhibitor",
+    "interactions": [
+      {
+        "drug": "Glipizide",
+        "drug_class": "Sulphonylurea antidiabetic",
+        "severity": "Monitor",
+        "mechanism": "Vijaysar stimulates insulin secretion; additive effect with glipizide risks hypoglycaemia",
+        "alternative": "Monitor blood glucose; reduce glipizide dose if needed"
+      },
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "Pterostilbene inhibits CYP2C9, increasing warfarin levels and bleeding risk",
+        "alternative": "Monitor INR regularly"
+      },
+      {
+        "drug": "Atorvastatin",
+        "drug_class": "Statin",
+        "severity": "Inform",
+        "mechanism": "Pterostilbene has complementary lipid-lowering effects; generally beneficial combination",
+        "alternative": "Safe combination; monitor liver function"
+      }
+    ]
+  },
+  "Manjistha": {
+    "botanical_name": "Rubia cordifolia",
+    "phytochemical": "Purpurin, Munjistin, Xanthopurpurin",
+    "enzyme": "CYP1A2 inhibitor; antiplatelet activity",
+    "interactions": [
+      {
+        "drug": "Warfarin",
+        "drug_class": "Anticoagulant",
+        "severity": "Monitor",
+        "mechanism": "Antiplatelet and mild CYP1A2 inhibition increases bleeding tendency with warfarin",
+        "alternative": "Monitor INR; watch for unusual bruising or bleeding"
+      },
+      {
+        "drug": "Theophylline",
+        "drug_class": "Bronchodilator",
+        "severity": "Monitor",
+        "mechanism": "CYP1A2 inhibition increases theophylline plasma levels, causing nausea, palpitations, and seizures at toxic levels",
+        "alternative": "Monitor theophylline levels; reduce dose if symptoms appear"
+      },
+      {
+        "drug": "Clozapine",
+        "drug_class": "Antipsychotic",
+        "severity": "Monitor",
+        "mechanism": "CYP1A2 inhibition increases clozapine plasma levels, increasing risk of seizures and agranulocytosis",
+        "alternative": "Monitor clozapine levels and blood counts closely"
+      }
+    ]
+  },
+  "Kutki": {
+    "botanical_name": "Picrorhiza kurroa",
+    "phytochemical": "Kutkin, Picroside I and II",
+    "enzyme": "CYP3A4 inducer; hepatoprotective; laxative effect",
+    "interactions": [
+      {
+        "drug": "Cyclosporine",
+        "drug_class": "Immunosuppressant",
+        "severity": "Contraindicated",
+        "mechanism": "Kutki induces CYP3A4, significantly reducing cyclosporine bioavailability — organ rejection risk in transplant patients",
+        "alternative": "Absolutely avoid in transplant patients"
+      },
+      {
+        "drug": "Paracetamol",
+        "drug_class": "Analgesic",
+        "severity": "Inform",
+        "mechanism": "Kutki is hepatoprotective; may reduce paracetamol-induced liver damage — generally beneficial",
+        "alternative": "No restriction; potentially protective combination"
+      },
+      {
+        "drug": "Oral contraceptives",
+        "drug_class": "Hormonal contraceptive",
+        "severity": "Monitor",
+        "mechanism": "CYP3A4 induction reduces contraceptive hormone levels, reducing contraceptive efficacy",
+        "alternative": "Use additional contraceptive method during Kutki use"
+      }
+    ]
+  }
+}
